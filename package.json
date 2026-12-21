@@ -8,8 +8,8 @@
   },
   "dependencies": {
     "@capacitor/core": "^6.0.0",
-    "boodoo": "^1.4.3",
-    "haticons": "^1.0.0"
+    "boodoo": "^1.4.4",
+    "haticons": "^1.0.4"
   },
   "devDependencies": {
     "@capacitor/cli": "^6.0.0"
